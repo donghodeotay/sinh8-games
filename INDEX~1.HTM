@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Sinh học 8 — Trò chơi học tập | Sinh dục · Quần xã · Hệ sinh thái</title>
+<meta name="description" content="8 trò chơi tương tác + 3 thí nghiệm Sinh học lớp 8: hệ sinh dục, quần xã, hệ sinh thái, chuỗi thức ăn, đa dạng sinh học." />
+<link rel="stylesheet" href="styles.css" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%BF%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <span class="brand-icon">🌿🧬</span>
+      <div>
+        <div class="brand-title">Sinh học 8 — Trò chơi học tập</div>
+        <div class="brand-sub">Sinh dục · Quần xã · Hệ sinh thái</div>
+      </div>
+    </div>
+    <span class="badge">8 trò chơi · 3 thí nghiệm</span>
+  </div>
+</header>
+
+<main class="container">
+
+<!-- HOME -->
+<section id="screen-home" class="screen active">
+  <div class="hero">
+    <h1>Học Sinh học qua trò chơi</h1>
+    <p class="lead">8 trò chơi tương tác và 3 thí nghiệm minh họa giúp bạn ôn tập các bài 39–44 (Sinh học lớp 8): hệ sinh dục, quần xã, hệ sinh thái, chuỗi thức ăn, đa dạng sinh học.</p>
+    <div class="hint-bar">💡 Mẹo: di chuột (hoặc chạm) vào các từ tiếng Việt để xem nghĩa tiếng Anh.</div>
+  </div>
+
+  <h2 class="section-h">8 trò chơi</h2>
+  <div class="tiles">
+    <div class="tile t-quiz" data-target="quiz"><div class="tile-icon">📝</div><div class="tile-title">Trắc nghiệm</div><div class="tile-desc">31 câu về sinh dục, quần xã, hệ sinh thái. Phản hồi tức thì.</div></div>
+    <div class="tile t-anat" data-target="anatomy"><div class="tile-icon">🩺</div><div class="tile-title">Sơ đồ giải phẫu</div><div class="tile-desc">Kéo nhãn (tinh hoàn, buồng trứng, tử cung…) vào đúng vị trí trên sơ đồ.</div></div>
+    <div class="tile t-match" data-target="match"><div class="tile-icon">🃏</div><div class="tile-title">Ghép cặp Cơ quan ↔ Chức năng</div><div class="tile-desc">Lật thẻ, ghép từng cơ quan với chức năng đúng.</div></div>
+    <div class="tile t-trophic" data-target="trophic"><div class="tile-icon">🐰</div><div class="tile-title">Phân loại bậc dinh dưỡng</div><div class="tile-desc">Kéo các sinh vật vào nhóm: SX / TT bậc 1 / TT bậc 2 / Phân giải.</div></div>
+    <div class="tile t-chain" data-target="chain"><div class="tile-icon">🔗</div><div class="tile-title">Xây chuỗi thức ăn</div><div class="tile-desc">Sắp xếp Cỏ → Châu chấu → Ếch → Rắn → Đại bàng theo đúng thứ tự.</div></div>
+    <div class="tile t-pyramid" data-target="pyramid"><div class="tile-icon">🔺</div><div class="tile-title">Tháp sinh thái</div><div class="tile-desc">Xếp các bậc vào tháp đáy rộng – đỉnh hẹp.</div></div>
+    <div class="tile t-bio" data-target="biodiv"><div class="tile-icon">🌳</div><div class="tile-title">Bảo vệ đa dạng sinh học</div><div class="tile-desc">Phân loại hành động: bảo vệ vs phá hoại đa dạng.</div></div>
+    <div class="tile t-contra" data-target="contra"><div class="tile-icon">🛡️</div><div class="tile-title">Biện pháp tránh thai</div><div class="tile-desc">Sắp xếp các biện pháp theo nhóm: kiêng / hàng rào / hormone / dụng cụ / phẫu thuật.</div></div>
+  </div>
+
+  <h2 class="section-h">3 thí nghiệm minh họa</h2>
+  <div class="tiles">
+    <div class="tile t-exp" data-target="exp1"><div class="tile-icon">🌍</div><div class="tile-title">TN 1: Mô phỏng hệ sinh thái</div><div class="tile-desc">Thêm thực vật, ăn cỏ, ăn thịt, phân giải; xem quần thể biến động theo thời gian.</div></div>
+    <div class="tile t-exp" data-target="exp2"><div class="tile-icon">🌳</div><div class="tile-title">TN 2: Hành động & Đa dạng</div><div class="tile-desc">Thử các hành động — xem chỉ số đa dạng sinh học và số loài thay đổi.</div></div>
+    <div class="tile t-exp" data-target="exp3"><div class="tile-icon">🥚</div><div class="tile-title">TN 3: Sự thụ tinh & phát triển phôi</div><div class="tile-desc">Animation 6 giai đoạn: trứng + tinh trùng → hợp tử → phôi → thai.</div></div>
+  </div>
+</section>
+
+<!-- 1. QUIZ -->
+<section id="screen-quiz" class="screen">
+  <div class="game-header">
+    <button class="btn btn-ghost btn-back-home">← Trang chủ</button>
+    <div class="game-title">Trắc nghiệm</div>
+    <div class="game-stats"><span>Tiến độ: <strong id="quiz-progress">0/0</strong></span><span>Đúng: <strong id="quiz-score">0</strong></span><button class="btn btn-secondary" id="quiz-restart">Làm lại</button></div>
+  </div>
+  <div id="quiz-box" class="questions"></div>
+</section>
+
+<!-- 2. ANATOMY -->
+<section id="screen-anatomy" class="screen">
+  <div class="game-header">
+    <button class="btn btn-ghost btn-back-home">← Trang chủ</button>
+    <div class="game-title" id="anat-title">Sơ đồ giải phẫu</div>
+    <div class="game-stats"><span>Đúng: <strong id="anat-score">0/0</strong></span><button class="btn btn-secondary" id="anat-restart">Chơi lại</button></div>
+  </div>
+  <div class="anat-tabs">
+    <button class="anat-tab active" data-anat="female">Nữ</button>
+    <button class="anat-tab" data-anat="male">Nam</button>
+  </div>
+  <p class="hint-bar">💡 Kéo nhãn (PC) hoặc chạm chọn rồi chạm điểm tròn (mobile) để gắn nhãn.</p>
+  <div class="anat-layout">
+    <div id="anat-svg" class="anat-stage"></div>
+    <div id="anat-labels" class="drag-pool anat-pool"></div>
+  </div>
+  <div id="anat-done" class="done-banner">🎉 Hoàn thành! Bạn đã ghép đúng tất cả các bộ phận.</div>
+</section>
+
+<!-- 3. MATCH -->
+<section id="screen-match" class="screen">
+  <div class="game-header">
+    <button class="btn btn-ghost btn-back-home">← Trang chủ</button>
+    <div class="game-title">Ghép cặp Cơ quan ↔ Chức năng</div>
+    <div class="game-stats"><span>Lượt lật: <strong id="match-moves">0</strong></span><button class="btn btn-secondary" id="match-restart">Chơi lại</button></div>
+  </div>
+  <p class="hint-bar">💡 Lật 2 thẻ để xem; nếu cơ quan ↔ chức năng khớp, thẻ ở lại.</p>
+  <div id="match-grid" class="memo-grid"></div>
+  <div id="match-done" class="done-banner">🎉 Hoàn thành tất cả các cặp!</div>
+</section>
+
+<!-- 4. TROPHIC -->
+<section id="screen-trophic" class="screen">
+  <div class="game-header">
+    <button class="btn btn-ghost btn-back-home">← Trang chủ</button>
+    <div class="game-title">Phân loại bậc dinh dưỡng</div>
+    <div class="game-stats"><span>Đúng: <strong id="trophic-score">0/0</strong></span><button class="btn btn-secondary" id="trophic-restart">Chơi lại</button></div>
+  </div>
+  <p class="hint-bar">💡 Kéo (PC) hoặc chạm chọn rồi chạm vào nhóm (mobile).</p>
+  <div id="trophic-pool" class="drag-pool"></div>
+  <div id="trophic-bins" class="drop-bins"></div>
+  <div id="trophic-done" class="done-banner">🎉 Phân loại đúng tất cả!</div>
+</section>
+
+<!-- 5. CHAIN -->
+<section id="screen-chain" class="screen">
+  <div class="game-header">
+    <button class="btn btn-ghost btn-back-home">← Trang chủ</button>
+    <div class="game-title">Xây chuỗi thức ăn</div>
+    <div class="game-stats"><span id="chain-progress">Chuỗi 1/4</span><button class="btn btn-secondary" id="chain-restart">Chơi lại</button></div>
+  </div>
+  <p class="hint-bar" id="chain-name">Sắp xếp các thẻ theo đúng thứ tự</p>
+  <p class="hint-bar">💡 Kéo các thẻ và thả vào vị trí khác để đổi chỗ.</p>
+  <div id="chain-board" class="chain-board"></div>
+  <div id="chain-fb" class="feedback"></div>
+  <div class="balance-controls">
+    <button class="btn btn-primary" id="chain-check">Kiểm tra</button>
+    <button class="btn btn-primary" id="chain-next" style="display:none">Tiếp theo →</button>
+  </div>
+</section>
+
+<!-- 6. PYRAMID -->
+<section id="screen-pyramid" class="screen">
+  <div class="game-header">
+    <button class="btn btn-ghost btn-back-home">← Trang chủ</button>
+    <div class="game-title">Tháp sinh thái</div>
+    <div class="game-stats"><span>Đúng: <strong id="pyramid-score">0/0</strong></span><button class="btn btn-secondary" id="pyramid-restart">Chơi lại</button></div>
+  </div>
+  <p class="hint-bar">💡 Kéo các bậc vào đúng vị trí trong tháp (đáy rộng — đỉnh hẹp).</p>
+  <div id="pyramid-pool" class="drag-pool"></div>
+  <div id="pyramid-stack" class="pyramid-stack"></div>
+  <div id="pyramid-done" class="done-banner">🎉 Tháp sinh thái đã hoàn chỉnh!</div>
+</section>
+
+<!-- 7. BIODIVERSITY -->
+<section id="screen-biodiv" class="screen">
+  <div class="game-header">
+    <button class="btn btn-ghost btn-back-home">← Trang chủ</button>
+    <div class="game-title">Bảo vệ đa dạng sinh học</div>
+    <div class="game-stats"><span>Đúng: <strong id="bio-score">0/0</strong></span><button class="btn btn-secondary" id="bio-restart">Chơi lại</button></div>
+  </div>
+  <p class="hint-bar">💡 Kéo các hành động vào nhóm tương ứng.</p>
+  <div id="bio-pool" class="drag-pool"></div>
+  <div class="drop-bins"><div id="bio-good" class="drop-bin"></div><div id="bio-bad" class="drop-bin"></div></div>
+  <div id="bio-done" class="done-banner">🎉 Phân loại xong!</div>
+</section>
+
+<!-- 8. CONTRACEPTION -->
+<section id="screen-contra" class="screen">
+  <div class="game-header">
+    <button class="btn btn-ghost btn-back-home">← Trang chủ</button>
+    <div class="game-title">Biện pháp tránh thai</div>
+    <div class="game-stats"><span>Đúng: <strong id="contra-score">0/0</strong></span><button class="btn btn-secondary" id="contra-restart">Chơi lại</button></div>
+  </div>
+  <p class="hint-bar">💡 Phân loại các biện pháp tránh thai theo cơ chế hoạt động.</p>
+  <div id="contra-pool" class="drag-pool"></div>
+  <div id="contra-bins" class="drop-bins"></div>
+  <div id="contra-done" class="done-banner">🎉 Phân loại đúng tất cả!</div>
+</section>
+
+<!-- EXP 1 -->
+<section id="screen-exp1" class="screen">
+  <div class="game-header">
+    <button class="btn btn-ghost btn-back-home">← Trang chủ</button>
+    <div class="game-title">TN 1: Mô phỏng hệ sinh thái</div>
+    <button class="btn btn-secondary" id="exp1-reset">Đặt lại</button>
+  </div>
+  <div class="exp-layout">
+    <div class="exp-stage">
+      <div id="exp1-bars" class="ecobars"></div>
+      <div id="exp1-stats" class="ecostats"></div>
+    </div>
+    <div class="exp-side">
+      <div class="exp-actions">
+        <button class="btn btn-primary" id="exp1-add-plant">🌿 +Thực vật</button>
+        <button class="btn btn-primary" id="exp1-add-herbi">🐰 +Ăn cỏ</button>
+        <button class="btn btn-primary" id="exp1-add-carni">🦊 +Ăn thịt</button>
+        <button class="btn btn-primary" id="exp1-add-decomp">🍄 +Phân giải</button>
+      </div>
+      <div class="exp-actions">
+        <button class="btn btn-secondary" id="exp1-play">▶ Chạy</button>
+        <button class="btn btn-secondary" id="exp1-pause">⏸ Dừng</button>
+      </div>
+      <div id="exp1-log" class="exp-log"></div>
+    </div>
+  </div>
+</section>
+
+<!-- EXP 2 -->
+<section id="screen-exp2" class="screen">
+  <div class="game-header">
+    <button class="btn btn-ghost btn-back-home">← Trang chủ</button>
+    <div class="game-title">TN 2: Hành động & Đa dạng sinh học</div>
+    <button class="btn btn-secondary" id="exp2-reset">Đặt lại</button>
+  </div>
+  <div class="exp-layout">
+    <div class="exp-stage">
+      <div class="diversity-meter">
+        <div>Đa dạng sinh học: <strong id="exp2-div">70</strong>/100</div>
+        <div class="meter-track"><div id="exp2-fill" class="meter-fill"></div></div>
+        <div>Số loài: <strong id="exp2-species">12</strong></div>
+        <div id="exp2-forest" class="forest-display">🌳🌳🌳🌳🌳🌳🌳🌳🌳🌳🌳🌳</div>
+      </div>
+    </div>
+    <div class="exp-side">
+      <div class="exp-actions">
+        <button class="btn btn-primary" id="exp2-plant">🌱 Trồng rừng</button>
+        <button class="btn btn-primary" id="exp2-protect">🛡️ Lập khu bảo tồn</button>
+        <button class="btn btn-primary" id="exp2-recycle">♻️ Tái chế rác</button>
+      </div>
+      <div class="exp-actions">
+        <button class="btn btn-danger" id="exp2-deforest">🪓 Phá rừng</button>
+        <button class="btn btn-danger" id="exp2-hunt">🏹 Săn bắt</button>
+        <button class="btn btn-danger" id="exp2-pollute">🛢️ Xả thải</button>
+      </div>
+      <div id="exp2-log" class="exp-log"></div>
+    </div>
+  </div>
+</section>
+
+<!-- EXP 3 -->
+<section id="screen-exp3" class="screen">
+  <div class="game-header">
+    <button class="btn btn-ghost btn-back-home">← Trang chủ</button>
+    <div class="game-title">TN 3: Sự thụ tinh & phát triển phôi</div>
+    <button class="btn btn-secondary" id="exp3-reset">Đặt lại</button>
+  </div>
+  <div class="exp-layout">
+    <div class="exp-stage">
+      <svg id="exp3-svg" viewBox="0 0 400 320" class="fert-svg"></svg>
+    </div>
+    <div class="exp-side">
+      <h3 id="exp3-stage">—</h3>
+      <p id="exp3-desc">—</p>
+      <div class="exp-actions">
+        <button class="btn btn-secondary" id="exp3-prev">← Trước</button>
+        <button class="btn btn-primary" id="exp3-next">Tiếp →</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<div id="term-tooltip" class="term-tooltip" role="tooltip" aria-hidden="true"></div>
+
+<footer class="footer">
+  <div class="footer-inner">Sinh học 8 · Bài 39–44 · Trò chơi học tập · Tài liệu tham khảo, không thay thế đề thi chính thức.</div>
+</footer>
+
+<script src="glossary.js"></script>
+<script src="content.js"></script>
+<script src="app.js"></script>
+<script src="games.js"></script>
+<script src="experiments.js"></script>
+</body>
+</html>
